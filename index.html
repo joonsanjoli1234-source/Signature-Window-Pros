@@ -1,0 +1,298 @@
+Signature Window Pros
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Signature Window Pros - Professional window installation services in Brooklyn, New York.">
+<title>Signature Window Pros | Brooklyn NY</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#172438;line-height:1.65}
+:root{
+--navy:#101e35;
+--blue:#173d69;
+--gold:#d6ad69;
+--light:#f5f6f8;
+--white:#fff;
+}
+.container{width:90%;max-width:1200px;margin:auto}
+a{text-decoration:none}
+.topbar{background:#0a1425;color:white;padding:10px 0;font-size:13px}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:white;position:sticky;top:0;z-index:20;box-shadow:0 3px 18px #00000012}
+.nav{height:85px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:23px;font-weight:900;color:var(--navy);line-height:1.15}
+.logo span{color:#bd8d42}
+.logo small{display:block;font-size:10px;letter-spacing:4px;color:#64748b}
+nav{display:flex;gap:25px}
+nav a{color:var(--navy);font-weight:bold;font-size:14px}
+nav a:hover{color:#bd8d42}
+.btn{display:inline-block;background:var(--gold);color:#142039;padding:14px 24px;border-radius:4px;font-weight:bold;transition:.25s}
+.btn:hover{background:white;transform:translateY(-2px)}
+.btn.blue{background:var(--blue);color:white}
+.btn.outline{background:transparent;border:1px solid white;color:white}
+.menu{display:none;padding:8px 12px;background:white;border:1px solid #ddd;font-size:22px}
+.hero{background:var(--navy);color:white}
+.hero-grid{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:40px;min-height:590px;padding:55px 0}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font-size:clamp(42px,5vw,66px);line-height:1.09;margin:20px 0;letter-spacing:-1px}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#d2dce9;font-size:17px;max-width:510px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:440px;object-fit:cover;border-radius:6px}
+.photo-note{position:absolute;bottom:20px;left:-15px;background:white;color:var(--navy);padding:15px 22px;font-weight:bold;box-shadow:0 8px 25px #0003}
+.photo-note small{display:block;color:#718096;font-weight:normal}
+.trust{background:white;padding:27px 0;border-bottom:1px solid #e7eaf0}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:15px}
+.trust strong{color:var(--navy);font-size:16px}
+.trust span{display:block;color:#778397;font-size:13px}
+.section{padding:85px 0}
+.heading{text-align:center;max-width:720px;margin:0 auto 45px}
+.heading h2{font-size:39px;color:var(--navy);line-height:1.2;margin:13px 0}
+.heading p{color:#748196}
+.services{background:var(--light)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;border:1px solid #e8ebef;padding:30px;border-radius:6px;transition:.25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 30px #101e3517}
+.card-icon{height:55px;width:55px;background:#f5efe4;color:#a77d3e;border-radius:6px;display:grid;place-items:center;font-size:26px;margin-bottom:18px}
+.card h3{color:var(--navy);font-size:20px;margin-bottom:10px}
+.card p{font-size:14px;color:#748196}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-image img{width:100%;height:430px;object-fit:cover;border-radius:6px}
+.about-copy h2{font-size:40px;color:var(--navy);line-height:1.2;margin:15px 0}
+.about-copy p{color:#748196;margin-bottom:16px}
+.checks{list-style:none;margin:22px 0}
+.checks li{margin:12px 0;font-weight:bold;color:var(--navy)}
+.checks li:before{content:"✓";color:#b88c4d;margin-right:12px}
+.video-section{background:#0a1425;color:white;padding:85px 0}
+.video-section .heading h2{color:white}
+.video-section .heading p{color:#b8c4d5}
+.video-frame{max-width:950px;margin:auto;background:#000;border:5px solid #ffffff12;border-radius:8px;overflow:hidden;box-shadow:0 20px 55px #0005}
+.video-frame video{width:100%;display:block;max-height:530px;background:#000}
+.video-help{text-align:center;color:#bac5d4;font-size:13px;margin-top:17px}
+.gallery{background:var(--light)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery-grid img{width:100%;height:250px;object-fit:cover;border-radius:5px;transition:.25s}
+.gallery-grid img:hover{transform:scale(1.02)}
+.cta{background:linear-gradient(110deg,#173d69,#101e35);padding:65px 0;color:white}
+.cta .container{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{font-size:32px}
+.cta p{color:#cbd7e7}
+.contact{background:#f5f6f8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-box{background:white;padding:32px;border:1px solid #e5e9ee;border-radius:6px}
+.contact-box h3{color:var(--navy);font-size:23px;margin-bottom:20px}
+.contact-box p{color:#718096;margin:18px 0}
+.contact-box strong{color:var(--navy)}
+.contact-box a:not(.btn){color:#173d69}
+footer{background:#081323;color:#c6d0dd;padding:35px 0;font-size:13px}
+footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}
+footer a{color:white}
+
+@media(max-width:850px){
+.hero-grid,.about-grid{grid-template-columns:1fr}
+.cards{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+.nav{height:72px}
+.menu{display:block}
+nav{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:22px;flex-direction:column}
+nav.open{display:flex}
+.nav>.btn{display:none}
+.hero-grid{padding:45px 0}
+.hero-photo img{height:290px}
+.photo-note{left:8px}
+.trust-grid{grid-template-columns:1fr}
+.cards,.gallery-grid,.contact-grid{grid-template-columns:1fr}
+.section{padding:60px 0}
+.heading h2,.about-copy h2{font-size:31px}
+.gallery-grid img{height:240px}
+.cta h2{font-size:27px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+ <div class="container">
+  <span>Professional Window Services | Brooklyn, NY</span>
+  <span>Call: <a href="tel:+18446093419" style="color:white">1-844-609-3419</a></span>
+ </div>
+</div>
+
+<header>
+ <div class="container nav">
+  <a href="#home" class="logo">SIGNATURE <span>WINDOW</span><small>PROS</small></a>
+  <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#services">Services</a>
+   <a href="#video">Our Video</a>
+   <a href="#gallery">Gallery</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <a href="tel:+18446093419" class="btn">☎ Call Now</a>
+ </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">Excellence In Every Detail</div>
+   <h1>Windows That Define <span>Your Space.</span></h1>
+   <p>Discover professional window installation services with Signature Window Pros. Let's bring a fresh perspective to your property in Brooklyn, New York.</p>
+   <div class="hero-actions">
+    <a class="btn" href="tel:+18446093419">☎ 1-844-609-3419</a>
+    <a class="btn outline" href="#contact">Contact Us</a>
+   </div>
+  </div>
+  <div class="hero-photo">
+   <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" alt="Luxury modern home architecture">
+   <div class="photo-note">SIGNATURE WINDOW PROS<small>Brooklyn, New York</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="trust">
+ <div class="container trust-grid">
+  <div><strong>Residential</strong><span>Window Service Enquiries</span></div>
+  <div><strong>Commercial</strong><span>Property Projects</span></div>
+  <div><strong>Brooklyn, NY</strong><span>Our Business Location</span></div>
+ </div>
+</section>
+
+<section class="section services" id="services">
+ <div class="container">
+  <div class="heading">
+   <div class="eyebrow">What We Offer</div>
+   <h2>Our Window Services</h2>
+   <p>Explore our window service categories and contact us to discuss the right options for your property.</p>
+  </div>
+  <div class="cards">
+   <div class="card"><div class="card-icon">▣</div><h3>Window Installation</h3><p>Professional window installation enquiries for your property.</p></div>
+   <div class="card"><div class="card-icon">↻</div><h3>Window Replacement</h3><p>Ask us about replacing existing windows in your home or property.</p></div>
+   <div class="card"><div class="card-icon">⚒</div><h3>Window Repair</h3><p>Contact us to discuss your window repair requirements.</p></div>
+   <div class="card"><div class="card-icon">⌂</div><h3>Residential Windows</h3><p>Window project enquiries for residential properties.</p></div>
+   <div class="card"><div class="card-icon">▥</div><h3>Commercial Windows</h3><p>Window project enquiries for commercial properties.</p></div>
+   <div class="card"><div class="card-icon">◇</div><h3>Custom Window Options</h3><p>Discuss custom window options for your project with our team.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="container about-grid">
+  <div class="about-image">
+   <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=90" alt="Beautiful modern home interior">
+  </div>
+  <div class="about-copy">
+   <div class="eyebrow">About Our Business</div>
+   <h2>A Better View Begins With Signature.</h2>
+   <p>Signature Window Pros is a window installation service located in Brooklyn, New York.</p>
+   <p>We welcome enquiries about window projects for residential and commercial properties. Contact us to discuss your requirements.</p>
+   <ul class="checks">
+    <li>Window Installation Enquiries</li>
+    <li>Residential Project Enquiries</li>
+    <li>Commercial Project Enquiries</li>
+    <li>Located in Brooklyn, NY</li>
+   </ul>
+   <a href="#contact" class="btn blue">Get In Touch</a>
+  </div>
+ </div>
+</section>
+
+<!-- VIDEO SECTION -->
+<section class="video-section" id="video">
+ <div class="container">
+  <div class="heading">
+   <div class="eyebrow">Watch Our Presentation</div>
+   <h2>See The World Through A Better View.</h2>
+   <p>Explore window designs, beautiful homes and installation inspiration.</p>
+  </div>
+
+  <div class="video-frame">
+   <video controls preload="metadata" poster="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85">
+    <source src="videos/signature-window-video.mp4" type="video/mp4">
+    Your browser does not support HTML video.
+   </video>
+  </div>
+  <p class="video-help">Upload your MP4 video to the videos folder in your GitHub repository.</p>
+ </div>
+</section>
+
+<section class="section gallery" id="gallery">
+ <div class="container">
+  <div class="heading">
+   <div class="eyebrow">Our Gallery</div>
+   <h2>Modern Homes & Window Inspiration</h2>
+   <p>Explore beautiful architectural spaces and modern window inspiration.</p>
+  </div>
+  <div class="gallery-grid">
+   <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Modern living room">
+   <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern house exterior">
+   <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85" alt="Modern interior">
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="container">
+  <div>
+   <h2>Let's Talk About Your Window Project.</h2>
+   <p>Get in touch with Signature Window Pros today.</p>
+  </div>
+  <a class="btn" href="tel:+18446093419">☎ Call 1-844-609-3419</a>
+ </div>
+</section>
+
+<section class="section contact" id="contact">
+ <div class="container">
+  <div class="heading">
+   <div class="eyebrow">Contact Us</div>
+   <h2>We Would Love To Hear From You.</h2>
+   <p>Contact Signature Window Pros for your window service enquiries.</p>
+  </div>
+  <div class="contact-grid">
+   <div class="contact-box">
+    <h3>Business Information</h3>
+    <p><strong>Business Name</strong><br>Signature Window Pros</p>
+    <p><strong>Phone Number</strong><br><a href="tel:+18446093419">1-844-609-3419</a></p>
+    <p><strong>Business Address</strong><br>20 MacDonough St, Brooklyn, NY 11216</p>
+    <p><strong>Business Hours</strong><br>Open 24 Hours (as listed on Google)</p>
+   </div>
+   <div class="contact-box">
+    <h3>Find Our Location</h3>
+    <p>20 MacDonough St<br>Brooklyn, NY 11216</p>
+    <a class="btn blue" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=20+MacDonough+St+Brooklyn+NY+11216">View Google Maps</a>
+    <p>Call us to discuss your window project.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <span>© <span id="year"></span> Signature Window Pros. All Rights Reserved.</span>
+  <span>Brooklyn, NY | <a href="tel:+18446093419">1-844-609-3419</a></span>
+ </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+document.querySelectorAll("nav a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.querySelector("nav").classList.remove("open");
+ });
+});
+</script>
+
+</body>
+</html>
